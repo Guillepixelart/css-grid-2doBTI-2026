@@ -1,0 +1,32 @@
+.root{
+    --espaciado: 5px;
+    --primary-color: #6574db;
+}
+
+.main{
+    display: grid;
+    grid-template-columns: 200px 1fr;
+}
+
+.sidebar{
+    background-color: var(--primary-color);
+    height: 100vh;
+    color: rgb(255, 0, 0);
+}
+
+.contenido{
+    background-color: blueviolet;
+    height: 100vh;
+    color: white;
+}
+
+.menu{
+    grid-column: 1 / 3;
+    text-align: center;
+    background-color: indigo;
+}
+
+.footer{
+    grid-column: 1 / 3;
+    background-color: darkred;
+}
